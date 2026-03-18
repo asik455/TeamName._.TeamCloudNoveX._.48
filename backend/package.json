@@ -1,0 +1,19 @@
+{
+  "name": "mediconsult-backend",
+  "version": "1.0.0",
+  "description": "Backend for MediConsult",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.1011.0",
+    "@aws-sdk/lib-dynamodb": "^3.1011.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "googleapis": "^144.0.0",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
